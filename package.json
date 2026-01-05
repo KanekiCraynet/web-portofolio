@@ -6,7 +6,7 @@
   },
   "scripts": {
     "build": "esbuild app/javascript/*.* --bundle --sourcemap --format=esm --outdir=app/assets/builds --public-path=/assets",
-    "build:css": "npx @tailwindcss/cli -i ./app/assets/stylesheets/src/application.tailwind.css -o ./app/assets/builds/app.css --minify"
+    "build:css": "npx @tailwindcss/cli -i ./app/styles/application.tailwind.css -o ./app/assets/builds/app.css --minify"
   },
   "dependencies": {
     "@rails/actiontext": "^8.1.100",
